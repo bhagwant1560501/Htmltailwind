@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+
+
+/* p::first-letter {
+    font-size: 40px !important;
+} */
+a::first-letter {
+    font-size: 50px !important;
+}
+body {
+     font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --primary : #c896ff;
+    --secondary : #f37335 ;
+    --ternory : #b6ccff ;
+}
+
+.cus_container {
+    max-width: 1620px;
+    margin: auto;
+    padding-inline: 20px;
+}
+.color_primary {
+    color: var(--primary);
+}
+.color_secondary {
+    color: var(--secondary);
+}
+.bg_primary {
+    background: var(--primary);
+}
+
+.text-ternory {
+    color: var(--ternory);
+}
+.bg-ternory {
+    background-color: var(--ternory);
+}
+.border-ternory {
+    border-color: var(--ternory);
+}
+.main_title {
+    font-size: 70px;
+}
+
+@media screen and (max-width:1600px) {
+  .main_title {
+    font-size: 60px;
+}
+  
+}
+
+
+
